@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deskour · 데스쿠르 — 바탕화면 파쿠르</title>
+<meta name="description" content="바탕화면의 아이콘과 열린 창을 뛰어넘는 일곱 캐릭터. Windows용 3D 파쿠르 앱 Deskour의 연속 점프와 공중 기술을 만나보세요.">
+<meta name="theme-color" content="#144eea"><link rel="icon" href="deskour.svg">
+<meta property="og:title" content="Deskour · Desktop Parkour"><meta property="og:description" content="창틀을 딛고, 아이콘을 넘어. A tiny parkour crew on your Windows desktop.">
+<meta property="og:image" content="https://namer-kimhyojin.github.io/deskour/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="deskour.css"><script src="deskour.js" defer></script></head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="deskour.svg" width="52" height="52" alt="">Deskour</a>
+<nav><a href="#demo" data-en="In action">시연 영상</a><a href="#crew" data-en="The crew">캐릭터</a><a href="#controls" data-en="Controls">조작법</a></nav>
+<button id="language" aria-label="View in English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></svg><span>EN</span></button>
+</div></header>
+<main>
+<section class="hero" id="demo">
+<div class="trail" aria-hidden="true">
+<svg viewBox="0 0 1480 560" preserveAspectRatio="xMidYMid slice" fill="none"><path d="M-60 496Q135 380 367 496C530 580 640 398 699 253Q759 71 988 64T1540 86" stroke="white" stroke-width="3" stroke-dasharray="10 14" stroke-linecap="round" opacity=".24"/>
+<g fill="white"><path opacity=".04" d="M465 560L820 0H950L596 560Z M626 560L982 0H1016L658 560Z M1211 560L1565 0H1700V560Z"/></g></svg>
+</div>
+<div class="wrap hero-grid">
+<div class="pitch">
+<div class="label"><b>//</b> DESKTOP PARKOUR</div>
+<h1><span data-en="Tiny runners.">창틀을 딛고,</span><em data-en="Big jumps.">아이콘을 넘어.</em></h1>
+<p data-en="Turn your Windows desktop into a parkour course. Pick one of seven 3D characters and watch them find a route across your open windows and icons.">바탕화면이 파쿠르 코스가 됩니다. 데스쿠르의 일곱 캐릭터 중 하나를 고르면 열린 창과 아이콘 사이를 스스로 뛰어다녀요.</p>
+<a href="#crew" class="cta"><span data-en="Meet the crew">캐릭터 만나기</span><svg viewBox="0 0 20 20"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
+<div class="availability" data-store-id="9N16D9F15HSG"><i></i><span data-en="Coming to Microsoft Store">Microsoft Store 출시 준비 중</span><small>Windows x64</small></div>
+</div>
+<div class="demo">
+<div class="screen" id="screen">
+<div class="strip"><span aria-hidden="true"><i></i><i></i><i></i></span><span>DESKOUR &nbsp;/&nbsp; <b id="clipName">01</b></span>
+<div class="tools"><button id="play" aria-label="재생"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
+<button id="expand" aria-label="전체 화면"><svg viewBox="0 0 20 20"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg></button></div></div>
+<video preload="metadata" loop muted playsinline id="movie" width="900" height="450" poster="flow.webp" src="flow.mp4" aria-label="창틀과 아이콘을 따라 뛰는 KITE의 연속 파쿠르 시연"></video>
+</div>
+<img src="vault.webp" alt="" class="swoop" width="434" height="572">
+<div class="tabs"><button aria-pressed="true" data-id="flow" data-en="Parkour">연속 파쿠르</button><button aria-pressed="false" data-id="vaults" data-en="Vaults">장애물 넘기</button><button aria-pressed="false" data-id="air" data-en="Aerials">공중회전</button></div>
+</div>
+</div>
+</section>
+<section class="wrap cast" id="crew">
+<div class="section-top"><h2 data-en="Meet the crew">오늘의 러너를 골라보세요</h2><div class="num">01 — 07</div></div>
+<div class="roster"></div>
+<div class="detail" aria-live="polite"><b id="move"></b><p id="bio"></p></div>
+</section>
+<section id="controls"><div class="wrap"><div class="section-top"><h2 data-en="A few mouse moves">마우스로 간단하게</h2><div class="num">DESKOUR &nbsp;/&nbsp; WINDOWS</div></div>
+<div class="steps">
+<article><svg viewBox="0 0 48 52"><rect x="8" y="3" width="32" height="46" rx="16"/><path d="M8 24H40M24 3V24"/><rect x="20" y="8" width="8" height="13" rx="4" fill="#ffcf22"/></svg>
+<h3 data-en="Click the wheel">휠 버튼 클릭</h3><p data-en="Press the wheel over your runner to switch to the next character.">캐릭터 위에서 휠을 한 번 누르면 다음 캐릭터로 바뀝니다.</p></article>
+<article><svg viewBox="0 0 48 52"><path d="M6 6L38 26L23 29L15 43Z" fill="#ffcf22"/><path d="M24 30L35 45M32 7h11v11m0-11-9 9"/></svg>
+<h3 data-en="Drag and drop">끌어다 놓기</h3><p data-en="Drag your runner somewhere new. They’ll look for a nearby spot to land.">원하는 위치로 옮겨 놓으면 캐릭터가 가까운 발판을 찾아 착지합니다.</p></article>
+<article><svg viewBox="0 0 48 52"><path d="M24 3a16 16 0 0 1 16 16v5H24Z" fill="#ffcf22"/><rect x="8" y="3" width="32" height="46" rx="16"/><path d="M8 24H40M24 3V24"/></svg>
+<h3 data-en="Right-click">오른쪽 클릭</h3><p data-en="Right-click your runner or the tray icon to pick a move, pause, or change the speed.">캐릭터나 알림 영역 아이콘을 눌러 동작을 고르고, 잠시 멈추거나 속도를 바꿔 보세요.</p></article>
+</div></div></section>
+</main><footer><div class="wrap"><a class="brand" href="#top"><img src="deskour.svg" width="38" height="38" alt="">Deskour</a><div class="footlinks"><a href="support.html" data-en="Support">지원</a><a href="privacy.html" data-en="Privacy policy">개인정보 처리방침</a></div></div></footer>
+</body></html>

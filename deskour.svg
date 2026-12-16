@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><g stroke="#101B35" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+<!-- The foothold is a complete, tilted title bar. -->
+<g transform="rotate(-7 270 390)">
+<rect x="67" y="336" width="375" height="119" rx="33" fill="#2E79FF"/>
+<path d="M76 400H433V421Q433 446 409 446H100Q76 446 76 421Z" fill="#B6E3FF" stroke="none"/>
+<path d="M76 400H433" fill="none" stroke-width="14"/>
+<g fill="#FFFFFF" stroke="none"><circle cx="101" cy="368" r="11"/><circle cx="134" cy="368" r="11"/></g>
+</g>
+<!-- Far arm streamed backwards -->
+<g transform="rotate(17 279 194)">
+<path d="M300 192L223 136Q210 126 194 128L149 145L158 189L203 178L244 224Z" fill="#FFA01B"/>
+<path d="M174 185L162 143Q159 130 142 132L120 137Q101 145 104 163L107 176Q110 195 132 196L163 195Z" fill="#394968"/>
+</g>
+<!-- Flying heel and extended leg -->
+<path d="M215 225L132 238L110 206L71 226L98 287Q106 304 127 302L211 287Q253 267 215 225Z" fill="#304360"/>
+<path d="M104 252L129 221L103 182Q95 172 80 178L58 188Q44 195 46 208L46 247Q46 260 60 261L86 259Z" fill="#FFCA24"/>
+<!-- Windbreaker -->
+<path d="M215 187Q240 160 293 163L339 221Q316 264 250 286Q222 280 185 220Z" fill="#FFD434"/>
+<path d="M216 248Q260 245 295 208L326 226Q301 256 254 274Z" fill="#FF971B" stroke="none"/>
+<!-- Tucked leading knee and shoe clearing the front of the sill -->
+<path d="M186 215Q160 220 160 251Q160 276 185 289L213 300L187 329L228 367L282 309Q299 283 273 261L214 225Q199 215 186 215Z" fill="#495D7E"/>
+<path d="M175 256Q183 265 201 272L242 289Q251 292 246 301L218 334L205 326L222 309Q231 297 219 289L191 277Q180 272 175 256Z" fill="#1D2A46" stroke="none"/>
+<path d="M209 319Q200 310 187 315L154 325Q142 332 149 350L182 399Q189 409 204 402L231 385Q245 375 237 359L224 333Z" fill="#FFCE21"/>
+<path d="M157 339L194 392" stroke="#FFF6CE" stroke-width="12" fill="none"/>
+<!-- Near arm locked to the top of the window -->
+<path d="M276 256Q255 204 283 194Q309 185 322 216L357 299L304 316Z" fill="#FFBF1B"/>
+<path d="M300 306L348 285Q359 281 369 295L383 315Q396 340 370 346L326 352Q310 354 307 342Z" fill="#455E85"/>
+<!-- White racing shell and edged stripe -->
+<g transform="rotate(10 355 150)">
+<path d="M248 152C248 89 296 42 357 42C415 42 458 86 458 145L442 196Q412 245 342 240C284 233 248 202 248 152Z" fill="#FCFEFF"/>
+<path d="M258 147Q298 201 389 215L392 224Q279 252 258 147Z" fill="#AFCCEA" stroke="none"/>
+<path d="M341 52Q385 45 416 113L381 124Q374 83 341 52Z" fill="#FFCA16" stroke="none"/>
+<!-- Visor -->
+<path d="M314 136Q320 116 350 111L439 100Q467 97 469 125L469 150Q469 226 389 233L365 233Q336 233 325 204Q312 175 314 136Z" fill="#102340"/>
+<path d="M329 154Q322 131 354 121L443 110Q459 111 457 127Q401 126 329 154Z" fill="#324F73" stroke="none"/>
+<path d="M367 158V182M428 151V174" stroke="#54F9F2" stroke-width="21" fill="none"/>
+<circle cx="288" cy="165" r="26" fill="#FFCB23" stroke-width="14"/>
+</g></g></svg>
