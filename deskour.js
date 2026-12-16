@@ -26,7 +26,7 @@ const namesKo=["카이트","루마","핍","모모","잉크","게코","보미"];
 const cards=roster.map(([name,tile],i)=>{
  const card=document.createElement("button");
  card.type="button";card.style.setProperty("--tile",tile);
- card.innerHTML='<img alt="" width="434" height="572" src="'+name.toLowerCase()+'.webp"><strong>'+name+'</strong>';
+ card.innerHTML='<img alt="" width="434" height="572" src="'+name.toLowerCase()+'.webp?v=1.12.3"><strong>'+name+'</strong>';
  card.onclick=()=>{selected=i;showCard()};
  one(".roster").append(card);return card;
 });
