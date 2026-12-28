@@ -2,16 +2,18 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Deskour · 데스쿠르 — 바탕화면 파쿠르</title>
-<meta name="description" content="바탕화면의 아이콘과 열린 창을 뛰어넘는 일곱 캐릭터. Windows용 3D 파쿠르 앱 Deskour의 연속 점프와 공중 기술을 만나보세요.">
+<meta name="description" content="Windows 바탕화면에서 파쿠르를 즐기는 Deskour의 러너를 만나보세요. 캐릭터 제작소 사용법과 .deskour 공유 게시판도 안내합니다.">
 <meta name="theme-color" content="#144eea"><link rel="icon" href="deskour.svg">
 <meta property="og:title" content="Deskour · Desktop Parkour"><meta property="og:description" content="창틀을 딛고, 아이콘을 넘어. A tiny parkour crew on your Windows desktop.">
 <meta property="og:image" content="https://namer-kimhyojin.github.io/deskour/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="deskour.css"><script src="deskour.js?v=1.12.3" defer></script></head>
+<link rel="stylesheet" href="deskour.css?v=workshop1"><script src="deskour.js?v=workshop1" defer></script></head>
 <body id="top">
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="deskour.svg" width="52" height="52" alt="">Deskour</a>
-<nav><a href="#demo" data-en="In action">시연 영상</a><a href="#crew" data-en="The crew">캐릭터</a><a href="#controls" data-en="Controls">조작법</a></nav>
+<nav><a href="#demo" data-en="In action">시연 영상</a><a href="#crew" data-en="The crew">캐릭터</a><a href="#controls" data-en="Controls">조작법</a>
+<a href="#workshop" data-en="Workshop">제작소</a>
+<a class="board-link" href="board.html" data-en="Share board">공유 게시판</a></nav>
 <button id="language" aria-label="View in English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></svg><span>EN</span></button>
 </div></header>
 <main>
@@ -26,7 +28,7 @@
 <h1><span data-en="Tiny runners.">창틀을 딛고,</span><em data-en="Big jumps.">아이콘을 넘어.</em></h1>
 <p data-en="Turn your Windows desktop into a parkour course. Pick one of seven 3D characters and watch them find a route across your open windows and icons.">바탕화면이 파쿠르 코스가 됩니다. 데스쿠르의 일곱 캐릭터 중 하나를 고르면 열린 창과 아이콘 사이를 스스로 뛰어다녀요.</p>
 <a href="https://apps.microsoft.com/detail/9n16d9f15hsg" class="cta"><span data-en="Get it on Microsoft Store">Microsoft Store에서 구매</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
-<div class="availability" data-store-id="9N16D9F15HSG"><i></i><span data-en="Now available">지금 구매 가능</span><small>Windows x64</small></div>
+<div class="availability" data-store-id="9N16D9F15HSG"><i></i><span data-en="Paid app · 7 runners">유료 앱 · 캐릭터 7종</span><small>Windows x64</small></div>
 </div>
 <div class="demo">
 <div class="screen" id="screen">
@@ -41,7 +43,7 @@
 </div>
 </section>
 <section class="wrap cast" id="crew">
-<div class="section-top"><h2 data-en="Meet the crew">오늘의 러너를 골라보세요</h2><div class="num">01 — 07</div></div>
+<div class="section-top"><h2 data-en="Meet the crew">오늘의 러너를 골라보세요</h2><div class="num">MICROSOFT STORE &nbsp;/&nbsp; 07</div></div>
 <div class="roster"></div>
 <div class="detail" aria-live="polite"><b id="move"></b><p id="bio"></p></div>
 </section>
@@ -54,5 +56,41 @@
 <article><svg viewBox="0 0 48 52"><path d="M24 3a16 16 0 0 1 16 16v5H24Z" fill="#ffcf22"/><rect x="8" y="3" width="32" height="46" rx="16"/><path d="M8 24H40M24 3V24"/></svg>
 <h3 data-en="Right-click">오른쪽 클릭</h3><p data-en="Right-click your runner or the tray icon to pick a move, pause, or change the speed.">캐릭터나 알림 영역 아이콘을 눌러 동작을 고르고, 잠시 멈추거나 속도를 바꿔 보세요.</p></article>
 </div></div></section>
+<section id="workshop" aria-labelledby="workshop-title">
+<div class="wrap">
+<div class="work-intro">
+<div class="work-copy">
+<div class="label"><b>//</b> CHARACTER WORKSHOP</div>
+<h2 id="workshop-title" data-en="Make your own runner">내 손으로 만드는 러너</h2>
+<p data-en="Start with one of 12 characters. Round out the cheeks, stretch the ears and try a new outfit. Preview a dance or a vault in 3D, then bring up to three runners to your desktop.">기본형 12종에서 하나를 골라 볼을 통통하게, 귀를 길쭉하게 바꿔 보세요. 새 옷을 입히고 3D로 댄스와 파쿠르를 확인한 뒤, 바탕화면에서 최대 세 명을 함께 움직일 수 있어요.</p>
+<p class="edition" data-en="Creating and opening .deskour files requires a build with Workshop (제작소) in the Control Center. The seven-runner Store edition shown above does not include Workshop.">.deskour 파일을 만들거나 열려면 제어 센터에 ‘제작소’가 있는 버전이 필요해요. 위에서 소개한 캐릭터 7종의 스토어 버전에는 제작소가 없습니다.</p>
+<a href="board.html" class="cta"><span data-en="Browse the share board">캐릭터 공유 게시판</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+</div>
+<div class="work-preview">
+<a href="maker.png" target="_blank" rel="noopener"><img src="maker.png" loading="lazy" width="936" height="676" alt="제작소 편집 화면 크게 보기" data-alt-en="Enlarge the Workshop editing screen"></a>
+<img class="mint" src="mint.png" loading="lazy" width="640" height="640" alt="토끼 캐릭터 민트별" data-alt-en="Mint Star, a custom bunny">
+</div>
+</div>
+<ol class="work-steps">
+<li><h3 data-en="Design a character">캐릭터 꾸미기</h3>
+<p data-en="Choose New (새 작업) in Workshop. Name your character, pick a base and adjust its shape and colors. Drag to rotate the preview. No Blender, Codex or rebuild needed.">제작소에서 ‘새 작업’을 누르고 이름과 기본형을 정해요. 외형과 색상을 조절하고 드래그로 돌려 보세요. Blender나 Codex 설치, 앱 재빌드 없이 만들 수 있어요.</p></li>
+<li><h3 data-en="Add to your desktop">바탕화면에 추가하기</h3>
+<p data-en="For a .deskour file, drag it into Workshop first. Select 목록에 저장 to save your design. In the Control Center, choose 캐릭터 → 추가 and page through your list with the arrows.">받은 .deskour 파일은 제작소로 끌어 놓으세요. 직접 만든 작품도, 받은 작품도 ‘목록에 저장’을 누른 뒤 제어 센터의 ‘캐릭터 → 추가’에서 아래쪽 화살표로 찾아 선택해요.</p></li>
+<li><h3 data-en="Share your design">작품 공유하기</h3>
+<p data-en="Export a .deskour file from 내 작품 → 내보내기. Choose it on the share board. Only posting on GitHub makes your username and recipe public. Reference images stay out of the file.">‘내 작품 → 내보내기’로 .deskour 파일을 저장하고 게시판에서 선택해요. GitHub에서 게시를 확정하면 계정명과 캐릭터 설정이 공개돼요. 참고 이미지는 파일에 담기지 않아요.</p></li>
+</ol>
+<details class="skill">
+<summary><span data-en="Optional · Create with the bundled Codex skill">선택 사항 · 내장 스킬로 Codex에 제작 요청하기</span></summary>
+<div class="skill-body">
+<div>
+<p data-en="Install Codex separately. In Workshop, press F1 (스킬 · 사용법) and choose 스킬 설치 → Codex에 설치. Restart Codex and open a new chat. Try this request.">Codex를 따로 설치한 뒤 제작소에서 F1(스킬 · 사용법)을 누르고 ‘스킬 설치 → Codex에 설치’를 선택하세요. Codex를 다시 실행하고 새 대화에서 이렇게 요청해 보세요.</p>
+<blockquote data-en="$deskour-character Use 솜이 as the base for a mint bunny with a gold star and scarf. Name it 민트별 and save it as 민트별.deskour.">$deskour-character 솜이를 기본형으로 민트색 털과 금색 별 장식, 스카프가 있는 토끼 민트별을 만들어 줘. 민트별.deskour로 저장해 줘.</blockquote>
+<a href="support.html#workshop" data-en="Installation and import guide →">설치와 가져오기 자세히 보기 →</a>
+</div>
+<a href="guide.png" target="_blank" rel="noopener"><img loading="lazy" width="936" height="676" src="guide.png" alt="스킬 설치 화면 크게 보기" data-alt-en="Enlarge the skill installation screen"></a>
+</div>
+</details>
+</div>
+</section>
 </main><footer><div class="wrap"><a class="brand" href="#top"><img src="deskour.svg" width="38" height="38" alt="">Deskour</a><div class="footlinks"><a href="support.html" data-en="Support">지원</a><a href="privacy.html" data-en="Privacy policy">개인정보 처리방침</a></div></div></footer>
 </body></html>

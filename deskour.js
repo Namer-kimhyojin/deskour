@@ -19,6 +19,7 @@ const clips=[
 const url=new URL(location.href);
 let en=url.searchParams.has("lang")?url.searchParams.get("lang")==="en":!navigator.language.toLowerCase().startsWith("ko");
 let selected=0, tab=0;
+const pageLinks=all("a[href^='board.html'], a[href^='support.html'], a[href^='privacy.html']");
 const buttons=all(".tabs button");
 const motion=matchMedia("(prefers-reduced-motion: reduce)");
 const t=(ko,english)=>en?english:ko;
@@ -49,7 +50,12 @@ function language(){
  all("[data-en]").forEach(node=>{node.dataset.ko??=node.textContent;node.textContent=t(node.dataset.ko,node.dataset.en)});
  one("#language span").textContent=t("EN","한국어");
  one("#language").setAttribute("aria-label",t("View in English","한국어로 보기"));
- all(".footlinks a").forEach(link=>{link.dataset.page??=link.getAttribute("href");link.href=link.dataset.page+"?lang="+t("ko","en")});
+ all("[data-alt-en]").forEach(img=>{img.dataset.altKo??=img.alt;img.alt=t(img.dataset.altKo,img.dataset.altEn)});
+ pageLinks.forEach(link=>{
+  const destination=new URL(link.href);
+  destination.searchParams.set("lang",t("ko","en"));
+  link.href=destination.href;
+ });
  updateMedia();showCard();
 }
 one("#language").onclick=()=>{

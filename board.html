@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>캐릭터 공유 게시판 · Deskour</title>
+<meta name="description" content="데스쿠르 제작소에서 만든 캐릭터를 공유하고, 마음에 드는 작품을 내려받아 바탕화면에 추가하세요.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="deskour.svg">
+<link rel="stylesheet" href="board.css?v=1">
+<script defer src="board.js?v=1"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./" data-local><img src="deskour.svg" alt="" width="48" height="48">Deskour</a>
+  <nav>
+    <a href="./" data-local data-en="Home">홈</a>
+    <a href="./#workshop" data-local data-en="Workshop guide">제작소 사용법</a>
+    <a id="language" href="?lang=en" lang="en">EN</a>
+  </nav>
+</header>
+<main>
+  <section class="banner">
+    <div class="wrap lead">
+      <div>
+        <b class="eyebrow"><i>//</i> DESKOUR COMMUNITY</b>
+        <h1 data-en="Character board">캐릭터 공유 게시판</h1>
+        <p data-en="Find a new desktop companion or share one you made.">마음에 드는 캐릭터를 데려오고, 직접 만든 작품을 소개해 보세요.</p>
+      </div>
+      <svg class="trail" aria-hidden="true" viewBox="0 0 500 180" fill="none">
+        <path d="M5 178Q22 44 136 105T240 80T201 74T412 104T478 26" stroke="#fff" stroke-opacity=".56" stroke-width="2.5" stroke-dasharray="5 10" stroke-linecap="round"/>
+        <path d="M467 41l-12-22 42-14-13 42-10-6 7-19z" fill="#fff"/>
+      </svg>
+      <button class="button yellow" id="share" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+        <span data-en="Share a character">내 캐릭터 공유</span>
+      </button>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="gallery" aria-labelledby="title">
+      <div class="toolbar">
+        <h2 id="title"><span data-en="Characters">공유 작품</span> <span id="count"></span></h2>
+        <label class="search">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="search" placeholder="캐릭터 이름, 기본형, 제작자 검색" aria-label="캐릭터 이름, 기본형, 제작자 검색" maxlength="60">
+        </label>
+        <button id="refresh" class="icon-button" title="새로고침" aria-label="새로고침">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 10a9 9 0 1 0-2 8M15 10h6V4"/></svg>
+        </button>
+      </div>
+      <div id="list"></div>
+      <p id="empty" hidden data-en="No matching characters. Try another name or creator.">검색 결과가 없습니다. 다른 이름이나 제작자로 검색해 보세요.</p>
+      <noscript>게시판을 이용하려면 자바스크립트를 켜 주세요. · Please enable JavaScript.
+        <a href="mint.deskour" download="민트별.deskour">민트별</a> · <a href="candy.deskour" download="별사탕.deskour">별사탕</a>
+      </noscript>
+      <div class="status">
+        <span id="notice" role="status"></span>
+        <button id="more" hidden data-en="Load older posts">이전 글 더 보기</button>
+        <a href="https://github.com/Namer-kimhyojin/deskour/issues?q=is%3Aissue%20is%3Aopen%20%22%5BDeskour%5D%22%20in%3Atitle" rel="noopener" target="_blank" data-en="Posts on GitHub ↗">GitHub 게시글 보기 ↗</a>
+      </div>
+    </section>
+    <section class="instructions">
+      <h2 data-en="Add a character to your desktop">내 바탕화면에 추가하기</h2>
+      <ol>
+        <li><strong data-en="Download a design">작품 다운로드</strong><p data-en="Save the .deskour file to your PC. No sign-in needed.">로그인 없이 .deskour 파일을 PC에 저장하세요.</p></li>
+        <li><strong data-en="Open it in Workshop">제작소에서 가져오기</strong><p data-en="Open Workshop in Deskour, choose Import and select the file.">데스쿠르의 제작소에서 ‘가져오기’를 눌러 파일을 여세요.</p></li>
+        <li><strong data-en="Preview and apply">미리 보고 적용하기</strong><p data-en="Check the design and motion, then select Save and apply.">외형과 동작을 확인하고 ‘저장 후 적용’을 누르세요.</p></li>
+      </ol>
+      <p class="help"><span data-en="Requires a version of Deskour with Workshop. You can import designs without Codex.">제작소가 포함된 데스쿠르 버전이 필요합니다. Codex 없이도 파일을 열 수 있어요.</span> <a href="./#workshop" data-local data-en="Workshop guide →">제작소 사용법 →</a></p>
+    </section>
+  </div>
+</main>
+<footer class="wrap">
+  <a href="./" data-local>Deskour</a>
+  <a href="support.html" data-local data-en="Support">고객지원</a>
+  <a href="privacy.html" data-local data-en="Privacy">개인정보 처리방침</a>
+</footer>
+<dialog id="shareDialog" aria-labelledby="dialogTitle">
+  <button type="button" class="icon-button" id="close" aria-label="닫기"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+  <h2 id="dialogTitle" data-en="Share a character">내 캐릭터 공유</h2>
+  <p data-en="Choose a .deskour file exported from Workshop. Your browser checks it locally.">제작소에서 ‘내보내기’로 저장한 .deskour 파일을 선택하세요. 파일은 이 기기에서 검사합니다.</p>
+  <label id="drop">
+    <input type="file" accept=".deskour" id="file" aria-label="캐릭터 파일 선택">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-6 6 6-6 6 6M3 15v5h18v-5"/></svg>
+    <strong data-en="Choose a file or drop it here">파일 선택 또는 여기에 끌어놓기</strong>
+    <small>.deskour · 2 KB</small>
+  </label>
+  <div id="check" role="status"></div>
+  <p class="privacy" data-en="Continuing sends the name and design settings to GitHub. Sign in and submit the issue to make them and your username public. Keep the code block intact. Close the issue to unlist it here. The issue stays public on GitHub.">계속하면 캐릭터 이름과 설정이 GitHub로 전달됩니다. 로그인 후 코드 블록을 유지한 채 글을 제출하면 계정명과 설정이 공개됩니다. 글을 닫으면 이 목록에서 사라지며 GitHub에는 남습니다.</p>
+  <a class="button" id="publish" target="_blank" rel="noopener noreferrer" aria-disabled="true" data-en="Continue on GitHub ↗">GitHub에서 게시 계속 ↗</a>
+</dialog>
+<template id="post">
+  <article>
+    <div class="art"><img alt="" loading="lazy" width="260" height="260"><small></small></div>
+    <div class="meta">
+      <p class="by"></p><h3></h3><p class="details"></p>
+      <div class="palette"></div>
+      <a class="button download"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M3 16v5h18v-5"/></svg><span></span></a>
+      <a class="comment" target="_blank" rel="noopener noreferrer" hidden></a>
+    </div>
+  </article>
+</template>
+</body>
+</html>
